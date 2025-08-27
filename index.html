@@ -1,0 +1,76 @@
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-gray-950 via-gray-900 to-black text-white">
+      {/* Navbar */}
+      <header className="flex justify-between items-center px-8 py-6 border-b border-gray-800">
+        <h1 className="text-2xl font-bold text-indigo-400">Draco IA</h1>
+        <nav className="space-x-6">
+          <a href="#services" className="hover:text-indigo-300">Servicios</a>
+          <a href="#about" className="hover:text-indigo-300">Nosotros</a>
+          <a href="#contact" className="hover:text-indigo-300">Contacto</a>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <section className="flex flex-col items-center justify-center text-center px-6 py-24">
+        <h2 className="text-5xl font-extrabold bg-gradient-to-r from-indigo-400 to-purple-500 bg-clip-text text-transparent">
+          Asistentes de IA para el futuro
+        </h2>
+        <p className="mt-6 text-lg text-gray-300 max-w-2xl">
+          En <span className="text-indigo-400 font-semibold">Draco IA</span> diseñamos asistentes inteligentes que potencian tu negocio, automatizan tareas y mejoran la experiencia de tus clientes.
+        </p>
+        <button className="mt-10 px-8 py-3 bg-indigo-500 hover:bg-indigo-600 rounded-2xl font-semibold shadow-lg">
+          Solicita una demo
+        </button>
+      </section>
+
+      {/* Servicios */}
+      <section id="services" className="px-6 py-20 max-w-6xl mx-auto">
+        <h3 className="text-3xl font-bold text-center mb-12">Nuestros Servicios</h3>
+        <div className="grid md:grid-cols-3 gap-10">
+          <div className="p-6 bg-gray-800 rounded-2xl shadow-lg hover:shadow-xl transition">
+            <h4 className="text-xl font-semibold mb-3 text-indigo-400">Asistentes Virtuales</h4>
+            <p className="text-gray-300">Bots personalizados para atención al cliente, disponibles 24/7.</p>
+          </div>
+          <div className="p-6 bg-gray-800 rounded-2xl shadow-lg hover:shadow-xl transition">
+            <h4 className="text-xl font-semibold mb-3 text-indigo-400">Automatización Empresarial</h4>
+            <p className="text-gray-300">Optimiza procesos repetitivos con IA para ahorrar tiempo y costos.</p>
+          </div>
+          <div className="p-6 bg-gray-800 rounded-2xl shadow-lg hover:shadow-xl transition">
+            <h4 className="text-xl font-semibold mb-3 text-indigo-400">Análisis Predictivo</h4>
+            <p className="text-gray-300">Usa datos para predecir tendencias y tomar mejores decisiones.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Nosotros */}
+      <section id="about" className="px-6 py-20 bg-gray-950">
+        <div className="max-w-4xl mx-auto text-center">
+          <h3 className="text-3xl font-bold mb-6">¿Quiénes somos?</h3>
+          <p className="text-gray-300 text-lg">
+            En Draco IA creemos en un futuro donde la inteligencia artificial es tu mejor aliado. Nuestro equipo combina tecnología de punta con creatividad para construir soluciones seguras, rápidas y efectivas.
+          </p>
+        </div>
+      </section>
+
+      {/* Contacto */}
+      <section id="contact" className="px-6 py-20 max-w-4xl mx-auto text-center">
+        <h3 className="text-3xl font-bold mb-6">Contáctanos</h3>
+        <p className="text-gray-300 mb-8">¿Listo para transformar tu negocio con IA? Escríbenos y te responderemos pronto.</p>
+        <form className="grid gap-6">
+          <input type="text" placeholder="Nombre" className="p-3 rounded-xl bg-gray-800 border border-gray-700" />
+          <input type="email" placeholder="Correo" className="p-3 rounded-xl bg-gray-800 border border-gray-700" />
+          <textarea placeholder="Mensaje" rows="4" className="p-3 rounded-xl bg-gray-800 border border-gray-700"></textarea>
+          <button className="px-6 py-3 bg-indigo-500 hover:bg-indigo-600 rounded-2xl font-semibold shadow-lg">
+            Enviar
+          </button>
+        </form>
+      </section>
+
+      {/* Footer */}
+      <footer className="text-center py-6 border-t border-gray-800 text-gray-400">
+        © {new Date().getFullYear()} Draco IA. Todos los derechos reservados.
+      </footer>
+    </div>
+  )
+}
